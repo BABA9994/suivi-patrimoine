@@ -1,0 +1,3 @@
+isin,nom,type,devise,ticker_yahoo,place,proxy_ticker,notes
+IE00B4L5Y983,iShares Core MSCI World UCITS ETF,etf,EUR,IWDA.AS,Euronext Amsterdam,,
+FCPE-EXEMPLE,FCPE Actions Monde (fictif),fcpe,EUR,,OPC (VL),,Valeurs de part fictives

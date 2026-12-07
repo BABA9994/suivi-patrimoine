@@ -1,0 +1,5 @@
+id,nom,institution,type,devise,date_ouverture,date_cloture,dans_patrimoine,notes
+courant,Compte courant,Banque Exemple,courant,EUR,2023-01-03,,1,Données fictives
+livret,Livret A,Banque Exemple,livret,EUR,2023-01-03,,1,
+pea,PEA,Courtier Exemple,pea,EUR,2023-03-01,,1,
+pee,PEE,Gestionnaire Exemple,pee,EUR,2023-01-16,,1,Abondement 100 % (fictif)

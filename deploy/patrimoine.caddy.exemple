@@ -1,0 +1,11 @@
+# Bloc à déposer dans le dossier d'extensions du proxy Caddy (remplacer ADRESSE par l'IP ou le domaine du serveur).
+# Pour une IP : certificat Let's Encrypt « shortlived » (6 jours, renouvelé automatiquement).
+ADRESSE {
+	tls {
+		issuer acme {
+			profile shortlived
+		}
+	}
+	import securite
+	reverse_proxy patrimoine-web:3000
+}

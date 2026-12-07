@@ -1,0 +1,15 @@
+node_modules
+.next
+.data
+.git
+.github
+.githooks
+.env
+.env.*
+!.env.example
+*.local
+donnees
+documents
+deploy
+*.log
+*.tsbuildinfo

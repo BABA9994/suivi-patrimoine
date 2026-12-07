@@ -1,0 +1,43 @@
+# Dépendances et constructions
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets et configuration propres à une installation : JAMAIS dans Git
+.env
+.env.*
+!.env.example
+*.local
+*.local.*
+.githooks/motifs-interdits.local
+
+# Données personnelles : JAMAIS dans Git (elles vivent hors du dépôt ou sur le serveur)
+/donnees/
+/documents/
+/data-local/
+*.pdf
+*.csv
+!exemple/**/*.csv
+*.xls
+*.xlsx
+*.xlsb
+*.ods
+*.db
+*.sqlite
+*.sql
+!lib/db/migrations/*.sql
+*.sql.gz
+*.tar.gz
+*.zip
+*.mmdb
+*.mmdb.gz
+
+# Divers
+.DS_Store
+Thumbs.db
+*.log
+coverage/
+.data/

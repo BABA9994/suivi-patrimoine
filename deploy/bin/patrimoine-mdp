@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Change le mot de passe de connexion au site (demandé au clavier, jamais affiché), puis redémarre le site.
+[ "$(id -u)" -eq 0 ] || exec sudo "$0" "$@"
+set -euo pipefail
+cd /opt/patrimoine
+read -rsp "Nouveau mot de passe (12 caractères minimum) : " mdp; echo
+empreinte="$(printf '%s' "$mdp" | docker compose exec -T collecte npx tsx scripts/mot-de-passe.ts --stdin)"
+unset mdp
+sed -i "s|^ADMIN_MOT_DE_PASSE_HASH=.*|ADMIN_MOT_DE_PASSE_HASH=${empreinte}|" .env
+docker compose up -d web collecte
+echo "Mot de passe changé ; les sessions ouvertes restent valides jusqu'à leur expiration."

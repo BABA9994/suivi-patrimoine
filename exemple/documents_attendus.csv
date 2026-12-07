@@ -1,0 +1,4 @@
+id,compte_id,libelle,frequence,regle,conseil,dernier_recu,actif,ordre
+courant-releve,courant,Relevé mensuel du compte courant,mensuel,fin+3,Espace client > Relevés,2026-10-31,1,10
+pea-releve,pea,Relevé annuel du PEA,annuel,31/01,Espace client > Documents,2026-01-31,1,20
+pee-releve,pee,Relevé annuel du PEE,annuel,15/02,Espace épargnant > Documents,2026-02-15,1,30

@@ -1,0 +1,7 @@
+[Unit]
+Description=Patrimoine : sauvegarde quotidienne de la base
+After=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/opt/patrimoine/deploy/sauvegarder.sh quotidienne

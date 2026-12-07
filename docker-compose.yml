@@ -1,0 +1,67 @@
+# Installation serveur : 3 conteneurs isolés (projet « patrimoine »).
+#   web       : le site (aucun port publié ; joint par le proxy HTTPS via le réseau externe PROXY_RESEAU)
+#   collecte  : relevé des cours, valorisations, tâches de nuit
+#   base      : PostgreSQL, joignable uniquement par web et collecte
+# Configuration : fichier .env à côté de ce fichier (voir .env.example), jamais commité.
+name: patrimoine
+
+x-app: &app
+  build: .
+  image: patrimoine-site:local
+  restart: unless-stopped
+  env_file: .env
+  environment:
+    NODE_ENV: production
+    DATABASE_URL: postgres://patrimoine:${POSTGRES_PASSWORD:?POSTGRES_PASSWORD manquant}@base:5432/patrimoine
+    CONFIANCE_PROXY: "1"
+    GEO_BASE: /data/geo/dbip-city-lite.mmdb
+  volumes:
+    - geo:/data/geo
+  depends_on:
+    base:
+      condition: service_healthy
+
+services:
+  web:
+    <<: *app
+    container_name: patrimoine-web
+    networks: [interne, proxy]
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/sante').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      start_period: 60s
+      retries: 3
+
+  collecte:
+    <<: *app
+    container_name: patrimoine-collecte
+    command: ["npx", "tsx", "scripts/collecte.ts"]
+    networks: [interne]
+
+  base:
+    image: postgres:17-alpine
+    container_name: patrimoine-base
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: patrimoine
+      POSTGRES_DB: patrimoine
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD manquant}
+    volumes:
+      - base:/var/lib/postgresql/data
+    networks: [interne]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U patrimoine -d patrimoine"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  base:
+  geo:
+
+networks:
+  interne:
+  proxy:
+    external: true
+    name: ${PROXY_RESEAU:-caddy-partage}

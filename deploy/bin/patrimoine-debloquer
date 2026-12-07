@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Adresses bannies : sans argument, la liste ; « patrimoine-debloquer <ip> » ou « patrimoine-debloquer --tout ».
+[ "$(id -u)" -eq 0 ] || exec sudo "$0" "$@"
+cd /opt/patrimoine && docker compose exec -T collecte npx tsx scripts/debloquer.ts "$@"

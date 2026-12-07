@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Lance la mise à jour tout de suite (« --forcer » pour reconstruire même sans changement).
+[ "$(id -u)" -eq 0 ] || exec sudo "$0" "$@"
+exec /opt/patrimoine/deploy/mettre-a-jour.sh "$@"

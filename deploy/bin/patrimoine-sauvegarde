@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Sauvegarde immédiate de la base dans /opt/patrimoine-sauvegardes.
+[ "$(id -u)" -eq 0 ] || exec sudo "$0" "$@"
+exec /opt/patrimoine/deploy/sauvegarder.sh manuelle

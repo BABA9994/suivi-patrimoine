@@ -1,0 +1,8 @@
+[Unit]
+Description=Patrimoine : mise à jour nocturne depuis le dépôt
+After=docker.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/patrimoine/deploy/mettre-a-jour.sh

@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# État du site : version en ligne, conteneurs, dernières mises à jour et sauvegardes.
+[ "$(id -u)" -eq 0 ] || exec sudo "$0" "$@"
+cd /opt/patrimoine || exit 1
+echo "Version : $(grep -m1 '"version"' package.json | cut -d'"' -f4) ($(git describe --tags --always))"
+docker compose ps --format 'table {{.Name}}\t{{.Status}}'
+echo; echo "Dernières mises à jour :"; journalctl -u patrimoine-maj -n 5 --no-pager -o cat 2>/dev/null
+echo; echo "Dernières sauvegardes :"; ls -1t /opt/patrimoine-sauvegardes 2>/dev/null | head -3

@@ -1,0 +1,749 @@
+id,compte_id,date,date_valeur,montant,devise,montant_eur,taux_eur,type,categorie,libelle,libelle_brut,contrepartie_compte_id,groupe_transfert,isin,source,source_ligne,estime
+ex-1,courant,2023-01-03,,2500.00,EUR,2500.00,1,apport_initial,,Solde d'ouverture,,,,,exemple,1,0
+ex-2,courant,2023-01-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,2,0
+ex-3,courant,2023-01-06,,-89.43,EUR,-89.43,1,depense,courses,Supermarché,,,,,exemple,3,0
+ex-4,courant,2023-01-14,,-79.05,EUR,-79.05,1,depense,courses,Supermarché,,,,,exemple,4,0
+ex-5,courant,2023-01-23,,-109.06,EUR,-109.06,1,depense,courses,Supermarché,,,,,exemple,5,0
+ex-6,courant,2023-01-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,6,0
+ex-7,courant,2023-01-12,,-35.79,EUR,-35.79,1,depense,restaurants,Restaurant,,,,,exemple,7,0
+ex-8,courant,2023-01-17,,-52.15,EUR,-52.15,1,depense,transport,Transports,,,,,exemple,8,0
+ex-9,courant,2023-01-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,9,0
+ex-10,courant,2023-01-21,,-52.18,EUR,-52.18,1,depense,loisirs,Sortie,,,,,exemple,10,0
+ex-11,courant,2023-01-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,11,0
+ex-12,courant,2023-01-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g11,,exemple,12,0
+ex-13,livret,2023-01-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g11,,exemple,13,0
+ex-14,pee,2023-01-16,,300.00,EUR,300.00,1,versement_epargne,,Versement volontaire (salaire),,,,,exemple,14,0
+ex-15,pee,2023-01-16,,300.00,EUR,300.00,1,abondement,,Abondement de l'employeur,,,,,exemple,15,0
+ex-16,pee,2023-01-16,,-600.00,EUR,-600.00,1,achat_titres,,Souscription FCPE Actions Monde (fictif),,,,FCPE-EXEMPLE,exemple,16,0
+ex-17,courant,2023-02-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,17,0
+ex-18,courant,2023-02-06,,-74.19,EUR,-74.19,1,depense,courses,Supermarché,,,,,exemple,18,0
+ex-19,courant,2023-02-14,,-75.44,EUR,-75.44,1,depense,courses,Supermarché,,,,,exemple,19,0
+ex-20,courant,2023-02-23,,-95.47,EUR,-95.47,1,depense,courses,Supermarché,,,,,exemple,20,0
+ex-21,courant,2023-02-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,21,0
+ex-22,courant,2023-02-12,,-96.15,EUR,-96.15,1,depense,restaurants,Restaurant,,,,,exemple,22,0
+ex-23,courant,2023-02-17,,-27.43,EUR,-27.43,1,depense,transport,Transports,,,,,exemple,23,0
+ex-24,courant,2023-02-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,24,0
+ex-25,courant,2023-02-21,,-171.76,EUR,-171.76,1,depense,loisirs,Sortie,,,,,exemple,25,0
+ex-26,courant,2023-02-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,26,0
+ex-27,courant,2023-02-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g26,,exemple,27,0
+ex-28,livret,2023-02-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g26,,exemple,28,0
+ex-29,courant,2023-03-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,29,0
+ex-30,courant,2023-03-06,,-104.63,EUR,-104.63,1,depense,courses,Supermarché,,,,,exemple,30,0
+ex-31,courant,2023-03-14,,-93.80,EUR,-93.80,1,depense,courses,Supermarché,,,,,exemple,31,0
+ex-32,courant,2023-03-23,,-128.58,EUR,-128.58,1,depense,courses,Supermarché,,,,,exemple,32,0
+ex-33,courant,2023-03-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,33,0
+ex-34,courant,2023-03-12,,-33.73,EUR,-33.73,1,depense,restaurants,Restaurant,,,,,exemple,34,0
+ex-35,courant,2023-03-17,,-71.51,EUR,-71.51,1,depense,transport,Transports,,,,,exemple,35,0
+ex-36,courant,2023-03-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,36,0
+ex-37,courant,2023-03-21,,-70.29,EUR,-70.29,1,depense,loisirs,Sortie,,,,,exemple,37,0
+ex-38,courant,2023-03-24,,-41.59,EUR,-41.59,1,depense,sante,Pharmacie,,,,,exemple,38,0
+ex-39,courant,2023-03-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,39,0
+ex-40,courant,2023-03-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g39,,exemple,40,0
+ex-41,livret,2023-03-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g39,,exemple,41,0
+ex-42,courant,2023-03-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g41,,exemple,42,0
+ex-43,pea,2023-03-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g41,,exemple,43,0
+ex-44,pea,2023-03-07,,-293.97,EUR,-293.97,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,44,0
+ex-45,courant,2023-04-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,45,0
+ex-46,courant,2023-04-06,,-104.90,EUR,-104.90,1,depense,courses,Supermarché,,,,,exemple,46,0
+ex-47,courant,2023-04-14,,-108.33,EUR,-108.33,1,depense,courses,Supermarché,,,,,exemple,47,0
+ex-48,courant,2023-04-23,,-92.34,EUR,-92.34,1,depense,courses,Supermarché,,,,,exemple,48,0
+ex-49,courant,2023-04-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,49,0
+ex-50,courant,2023-04-12,,-73.82,EUR,-73.82,1,depense,restaurants,Restaurant,,,,,exemple,50,0
+ex-51,courant,2023-04-17,,-23.77,EUR,-23.77,1,depense,transport,Transports,,,,,exemple,51,0
+ex-52,courant,2023-04-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,52,0
+ex-53,courant,2023-04-21,,-83.25,EUR,-83.25,1,depense,loisirs,Sortie,,,,,exemple,53,0
+ex-54,courant,2023-04-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,54,0
+ex-55,courant,2023-04-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g54,,exemple,55,0
+ex-56,livret,2023-04-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g54,,exemple,56,0
+ex-57,courant,2023-04-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g56,,exemple,57,0
+ex-58,pea,2023-04-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g56,,exemple,58,0
+ex-59,pea,2023-04-07,,-289.44,EUR,-289.44,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,59,0
+ex-60,pee,2023-04-16,,300.00,EUR,300.00,1,versement_epargne,,Versement volontaire (salaire),,,,,exemple,60,0
+ex-61,pee,2023-04-16,,300.00,EUR,300.00,1,abondement,,Abondement de l'employeur,,,,,exemple,61,0
+ex-62,pee,2023-04-16,,-600.00,EUR,-600.00,1,achat_titres,,Souscription FCPE Actions Monde (fictif),,,,FCPE-EXEMPLE,exemple,62,0
+ex-63,courant,2023-05-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,63,0
+ex-64,courant,2023-05-06,,-105.13,EUR,-105.13,1,depense,courses,Supermarché,,,,,exemple,64,0
+ex-65,courant,2023-05-14,,-97.19,EUR,-97.19,1,depense,courses,Supermarché,,,,,exemple,65,0
+ex-66,courant,2023-05-23,,-87.99,EUR,-87.99,1,depense,courses,Supermarché,,,,,exemple,66,0
+ex-67,courant,2023-05-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,67,0
+ex-68,courant,2023-05-12,,-93.55,EUR,-93.55,1,depense,restaurants,Restaurant,,,,,exemple,68,0
+ex-69,courant,2023-05-17,,-61.94,EUR,-61.94,1,depense,transport,Transports,,,,,exemple,69,0
+ex-70,courant,2023-05-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,70,0
+ex-71,courant,2023-05-21,,-160.63,EUR,-160.63,1,depense,loisirs,Sortie,,,,,exemple,71,0
+ex-72,courant,2023-05-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,72,0
+ex-73,courant,2023-05-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g72,,exemple,73,0
+ex-74,livret,2023-05-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g72,,exemple,74,0
+ex-75,courant,2023-05-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g74,,exemple,75,0
+ex-76,pea,2023-05-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g74,,exemple,76,0
+ex-77,pea,2023-05-07,,-226.27,EUR,-226.27,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,77,0
+ex-78,courant,2023-06-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,78,0
+ex-79,courant,2023-06-06,,-87.28,EUR,-87.28,1,depense,courses,Supermarché,,,,,exemple,79,0
+ex-80,courant,2023-06-14,,-128.81,EUR,-128.81,1,depense,courses,Supermarché,,,,,exemple,80,0
+ex-81,courant,2023-06-23,,-77.08,EUR,-77.08,1,depense,courses,Supermarché,,,,,exemple,81,0
+ex-82,courant,2023-06-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,82,0
+ex-83,courant,2023-06-12,,-63.45,EUR,-63.45,1,depense,restaurants,Restaurant,,,,,exemple,83,0
+ex-84,courant,2023-06-17,,-65.43,EUR,-65.43,1,depense,transport,Transports,,,,,exemple,84,0
+ex-85,courant,2023-06-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,85,0
+ex-86,courant,2023-06-21,,-142.68,EUR,-142.68,1,depense,loisirs,Sortie,,,,,exemple,86,0
+ex-87,courant,2023-06-24,,-66.78,EUR,-66.78,1,depense,sante,Pharmacie,,,,,exemple,87,0
+ex-88,courant,2023-06-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,88,0
+ex-89,courant,2023-06-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g88,,exemple,89,0
+ex-90,livret,2023-06-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g88,,exemple,90,0
+ex-91,courant,2023-06-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g90,,exemple,91,0
+ex-92,pea,2023-06-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g90,,exemple,92,0
+ex-93,pea,2023-06-07,,-228.89,EUR,-228.89,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,93,0
+ex-94,courant,2023-07-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,94,0
+ex-95,courant,2023-07-06,,-122.53,EUR,-122.53,1,depense,courses,Supermarché,,,,,exemple,95,0
+ex-96,courant,2023-07-14,,-88.82,EUR,-88.82,1,depense,courses,Supermarché,,,,,exemple,96,0
+ex-97,courant,2023-07-23,,-111.72,EUR,-111.72,1,depense,courses,Supermarché,,,,,exemple,97,0
+ex-98,courant,2023-07-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,98,0
+ex-99,courant,2023-07-12,,-77.55,EUR,-77.55,1,depense,restaurants,Restaurant,,,,,exemple,99,0
+ex-100,courant,2023-07-17,,-54.79,EUR,-54.79,1,depense,transport,Transports,,,,,exemple,100,0
+ex-101,courant,2023-07-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,101,0
+ex-102,courant,2023-07-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,102,0
+ex-103,courant,2023-07-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g102,,exemple,103,0
+ex-104,livret,2023-07-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g102,,exemple,104,0
+ex-105,courant,2023-07-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g104,,exemple,105,0
+ex-106,pea,2023-07-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g104,,exemple,106,0
+ex-107,pea,2023-07-07,,-238.04,EUR,-238.04,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,107,0
+ex-108,pee,2023-07-16,,300.00,EUR,300.00,1,versement_epargne,,Versement volontaire (salaire),,,,,exemple,108,0
+ex-109,pee,2023-07-16,,300.00,EUR,300.00,1,abondement,,Abondement de l'employeur,,,,,exemple,109,0
+ex-110,pee,2023-07-16,,-600.00,EUR,-600.00,1,achat_titres,,Souscription FCPE Actions Monde (fictif),,,,FCPE-EXEMPLE,exemple,110,0
+ex-111,courant,2023-08-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,111,0
+ex-112,courant,2023-08-06,,-109.85,EUR,-109.85,1,depense,courses,Supermarché,,,,,exemple,112,0
+ex-113,courant,2023-08-14,,-73.64,EUR,-73.64,1,depense,courses,Supermarché,,,,,exemple,113,0
+ex-114,courant,2023-08-23,,-112.09,EUR,-112.09,1,depense,courses,Supermarché,,,,,exemple,114,0
+ex-115,courant,2023-08-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,115,0
+ex-116,courant,2023-08-12,,-81.77,EUR,-81.77,1,depense,restaurants,Restaurant,,,,,exemple,116,0
+ex-117,courant,2023-08-17,,-79.59,EUR,-79.59,1,depense,transport,Transports,,,,,exemple,117,0
+ex-118,courant,2023-08-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,118,0
+ex-119,courant,2023-08-24,,-47.01,EUR,-47.01,1,depense,sante,Pharmacie,,,,,exemple,119,0
+ex-120,courant,2023-08-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,120,0
+ex-121,courant,2023-08-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g120,,exemple,121,0
+ex-122,livret,2023-08-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g120,,exemple,122,0
+ex-123,courant,2023-08-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g122,,exemple,123,0
+ex-124,pea,2023-08-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g122,,exemple,124,0
+ex-125,pea,2023-08-07,,-239.20,EUR,-239.20,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,125,0
+ex-126,courant,2023-09-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,126,0
+ex-127,courant,2023-09-06,,-97.70,EUR,-97.70,1,depense,courses,Supermarché,,,,,exemple,127,0
+ex-128,courant,2023-09-14,,-80.08,EUR,-80.08,1,depense,courses,Supermarché,,,,,exemple,128,0
+ex-129,courant,2023-09-23,,-77.03,EUR,-77.03,1,depense,courses,Supermarché,,,,,exemple,129,0
+ex-130,courant,2023-09-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,130,0
+ex-131,courant,2023-09-12,,-34.72,EUR,-34.72,1,depense,restaurants,Restaurant,,,,,exemple,131,0
+ex-132,courant,2023-09-17,,-66.09,EUR,-66.09,1,depense,transport,Transports,,,,,exemple,132,0
+ex-133,courant,2023-09-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,133,0
+ex-134,courant,2023-09-21,,-92.00,EUR,-92.00,1,depense,loisirs,Sortie,,,,,exemple,134,0
+ex-135,courant,2023-09-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,135,0
+ex-136,courant,2023-09-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g135,,exemple,136,0
+ex-137,livret,2023-09-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g135,,exemple,137,0
+ex-138,courant,2023-09-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g137,,exemple,138,0
+ex-139,pea,2023-09-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g137,,exemple,139,0
+ex-140,pea,2023-09-07,,-243.14,EUR,-243.14,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,140,0
+ex-141,courant,2023-10-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,141,0
+ex-142,courant,2023-10-06,,-96.95,EUR,-96.95,1,depense,courses,Supermarché,,,,,exemple,142,0
+ex-143,courant,2023-10-14,,-102.97,EUR,-102.97,1,depense,courses,Supermarché,,,,,exemple,143,0
+ex-144,courant,2023-10-23,,-123.00,EUR,-123.00,1,depense,courses,Supermarché,,,,,exemple,144,0
+ex-145,courant,2023-10-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,145,0
+ex-146,courant,2023-10-12,,-95.54,EUR,-95.54,1,depense,restaurants,Restaurant,,,,,exemple,146,0
+ex-147,courant,2023-10-17,,-71.84,EUR,-71.84,1,depense,transport,Transports,,,,,exemple,147,0
+ex-148,courant,2023-10-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,148,0
+ex-149,courant,2023-10-21,,-127.21,EUR,-127.21,1,depense,loisirs,Sortie,,,,,exemple,149,0
+ex-150,courant,2023-10-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,150,0
+ex-151,courant,2023-10-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g150,,exemple,151,0
+ex-152,livret,2023-10-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g150,,exemple,152,0
+ex-153,courant,2023-10-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g152,,exemple,153,0
+ex-154,pea,2023-10-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g152,,exemple,154,0
+ex-155,pea,2023-10-07,,-258.79,EUR,-258.79,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,155,0
+ex-156,pee,2023-10-16,,300.00,EUR,300.00,1,versement_epargne,,Versement volontaire (salaire),,,,,exemple,156,0
+ex-157,pee,2023-10-16,,300.00,EUR,300.00,1,abondement,,Abondement de l'employeur,,,,,exemple,157,0
+ex-158,pee,2023-10-16,,-600.00,EUR,-600.00,1,achat_titres,,Souscription FCPE Actions Monde (fictif),,,,FCPE-EXEMPLE,exemple,158,0
+ex-159,courant,2023-11-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,159,0
+ex-160,courant,2023-11-06,,-79.06,EUR,-79.06,1,depense,courses,Supermarché,,,,,exemple,160,0
+ex-161,courant,2023-11-14,,-80.57,EUR,-80.57,1,depense,courses,Supermarché,,,,,exemple,161,0
+ex-162,courant,2023-11-23,,-83.92,EUR,-83.92,1,depense,courses,Supermarché,,,,,exemple,162,0
+ex-163,courant,2023-11-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,163,0
+ex-164,courant,2023-11-12,,-48.67,EUR,-48.67,1,depense,restaurants,Restaurant,,,,,exemple,164,0
+ex-165,courant,2023-11-17,,-49.10,EUR,-49.10,1,depense,transport,Transports,,,,,exemple,165,0
+ex-166,courant,2023-11-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,166,0
+ex-167,courant,2023-11-24,,-20.29,EUR,-20.29,1,depense,sante,Pharmacie,,,,,exemple,167,0
+ex-168,courant,2023-11-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,168,0
+ex-169,courant,2023-11-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g168,,exemple,169,0
+ex-170,livret,2023-11-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g168,,exemple,170,0
+ex-171,courant,2023-11-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g170,,exemple,171,0
+ex-172,pea,2023-11-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g170,,exemple,172,0
+ex-173,pea,2023-11-07,,-254.36,EUR,-254.36,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,173,0
+ex-174,courant,2023-12-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,174,0
+ex-175,courant,2023-12-06,,-103.98,EUR,-103.98,1,depense,courses,Supermarché,,,,,exemple,175,0
+ex-176,courant,2023-12-14,,-127.19,EUR,-127.19,1,depense,courses,Supermarché,,,,,exemple,176,0
+ex-177,courant,2023-12-23,,-111.43,EUR,-111.43,1,depense,courses,Supermarché,,,,,exemple,177,0
+ex-178,courant,2023-12-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,178,0
+ex-179,courant,2023-12-12,,-71.24,EUR,-71.24,1,depense,restaurants,Restaurant,,,,,exemple,179,0
+ex-180,courant,2023-12-17,,-57.06,EUR,-57.06,1,depense,transport,Transports,,,,,exemple,180,0
+ex-181,courant,2023-12-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,181,0
+ex-182,courant,2023-12-24,,-82.97,EUR,-82.97,1,depense,sante,Pharmacie,,,,,exemple,182,0
+ex-183,courant,2023-12-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,183,0
+ex-184,courant,2023-12-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g183,,exemple,184,0
+ex-185,livret,2023-12-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g183,,exemple,185,0
+ex-186,courant,2023-12-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g185,,exemple,186,0
+ex-187,pea,2023-12-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g185,,exemple,187,0
+ex-188,pea,2023-12-07,,-259.30,EUR,-259.30,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,188,0
+ex-189,livret,2023-12-31,,72.00,EUR,72.00,1,interets,,Intérêts annuels,,,,,exemple,189,0
+ex-190,courant,2024-01-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,190,0
+ex-191,courant,2024-01-06,,-117.87,EUR,-117.87,1,depense,courses,Supermarché,,,,,exemple,191,0
+ex-192,courant,2024-01-14,,-93.54,EUR,-93.54,1,depense,courses,Supermarché,,,,,exemple,192,0
+ex-193,courant,2024-01-23,,-93.94,EUR,-93.94,1,depense,courses,Supermarché,,,,,exemple,193,0
+ex-194,courant,2024-01-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,194,0
+ex-195,courant,2024-01-12,,-38.28,EUR,-38.28,1,depense,restaurants,Restaurant,,,,,exemple,195,0
+ex-196,courant,2024-01-17,,-58.06,EUR,-58.06,1,depense,transport,Transports,,,,,exemple,196,0
+ex-197,courant,2024-01-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,197,0
+ex-198,courant,2024-01-21,,-54.14,EUR,-54.14,1,depense,loisirs,Sortie,,,,,exemple,198,0
+ex-199,courant,2024-01-24,,-31.36,EUR,-31.36,1,depense,sante,Pharmacie,,,,,exemple,199,0
+ex-200,courant,2024-01-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,200,0
+ex-201,courant,2024-01-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g200,,exemple,201,0
+ex-202,livret,2024-01-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g200,,exemple,202,0
+ex-203,courant,2024-01-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g202,,exemple,203,0
+ex-204,pea,2024-01-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g202,,exemple,204,0
+ex-205,pea,2024-01-07,,-260.00,EUR,-260.00,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,205,0
+ex-206,pee,2024-01-16,,300.00,EUR,300.00,1,versement_epargne,,Versement volontaire (salaire),,,,,exemple,206,0
+ex-207,pee,2024-01-16,,300.00,EUR,300.00,1,abondement,,Abondement de l'employeur,,,,,exemple,207,0
+ex-208,pee,2024-01-16,,-600.00,EUR,-600.00,1,achat_titres,,Souscription FCPE Actions Monde (fictif),,,,FCPE-EXEMPLE,exemple,208,0
+ex-209,courant,2024-02-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,209,0
+ex-210,courant,2024-02-06,,-70.01,EUR,-70.01,1,depense,courses,Supermarché,,,,,exemple,210,0
+ex-211,courant,2024-02-14,,-79.08,EUR,-79.08,1,depense,courses,Supermarché,,,,,exemple,211,0
+ex-212,courant,2024-02-23,,-76.09,EUR,-76.09,1,depense,courses,Supermarché,,,,,exemple,212,0
+ex-213,courant,2024-02-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,213,0
+ex-214,courant,2024-02-12,,-59.09,EUR,-59.09,1,depense,restaurants,Restaurant,,,,,exemple,214,0
+ex-215,courant,2024-02-17,,-21.53,EUR,-21.53,1,depense,transport,Transports,,,,,exemple,215,0
+ex-216,courant,2024-02-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,216,0
+ex-217,courant,2024-02-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,217,0
+ex-218,courant,2024-02-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g217,,exemple,218,0
+ex-219,livret,2024-02-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g217,,exemple,219,0
+ex-220,courant,2024-02-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g219,,exemple,220,0
+ex-221,pea,2024-02-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g219,,exemple,221,0
+ex-222,pea,2024-02-07,,-265.62,EUR,-265.62,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,222,0
+ex-223,courant,2024-03-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,223,0
+ex-224,courant,2024-03-06,,-90.84,EUR,-90.84,1,depense,courses,Supermarché,,,,,exemple,224,0
+ex-225,courant,2024-03-14,,-91.85,EUR,-91.85,1,depense,courses,Supermarché,,,,,exemple,225,0
+ex-226,courant,2024-03-23,,-77.37,EUR,-77.37,1,depense,courses,Supermarché,,,,,exemple,226,0
+ex-227,courant,2024-03-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,227,0
+ex-228,courant,2024-03-12,,-97.91,EUR,-97.91,1,depense,restaurants,Restaurant,,,,,exemple,228,0
+ex-229,courant,2024-03-17,,-79.59,EUR,-79.59,1,depense,transport,Transports,,,,,exemple,229,0
+ex-230,courant,2024-03-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,230,0
+ex-231,courant,2024-03-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,231,0
+ex-232,courant,2024-03-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g231,,exemple,232,0
+ex-233,livret,2024-03-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g231,,exemple,233,0
+ex-234,courant,2024-03-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g233,,exemple,234,0
+ex-235,pea,2024-03-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g233,,exemple,235,0
+ex-236,pea,2024-03-07,,-270.92,EUR,-270.92,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,236,0
+ex-237,courant,2024-04-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,237,0
+ex-238,courant,2024-04-06,,-90.56,EUR,-90.56,1,depense,courses,Supermarché,,,,,exemple,238,0
+ex-239,courant,2024-04-14,,-85.89,EUR,-85.89,1,depense,courses,Supermarché,,,,,exemple,239,0
+ex-240,courant,2024-04-23,,-119.73,EUR,-119.73,1,depense,courses,Supermarché,,,,,exemple,240,0
+ex-241,courant,2024-04-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,241,0
+ex-242,courant,2024-04-12,,-42.92,EUR,-42.92,1,depense,restaurants,Restaurant,,,,,exemple,242,0
+ex-243,courant,2024-04-17,,-21.39,EUR,-21.39,1,depense,transport,Transports,,,,,exemple,243,0
+ex-244,courant,2024-04-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,244,0
+ex-245,courant,2024-04-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,245,0
+ex-246,courant,2024-04-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g245,,exemple,246,0
+ex-247,livret,2024-04-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g245,,exemple,247,0
+ex-248,courant,2024-04-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g247,,exemple,248,0
+ex-249,pea,2024-04-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g247,,exemple,249,0
+ex-250,pea,2024-04-07,,-279.24,EUR,-279.24,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,250,0
+ex-251,pee,2024-04-16,,300.00,EUR,300.00,1,versement_epargne,,Versement volontaire (salaire),,,,,exemple,251,0
+ex-252,pee,2024-04-16,,300.00,EUR,300.00,1,abondement,,Abondement de l'employeur,,,,,exemple,252,0
+ex-253,pee,2024-04-16,,-600.00,EUR,-600.00,1,achat_titres,,Souscription FCPE Actions Monde (fictif),,,,FCPE-EXEMPLE,exemple,253,0
+ex-254,courant,2024-05-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,254,0
+ex-255,courant,2024-05-06,,-71.62,EUR,-71.62,1,depense,courses,Supermarché,,,,,exemple,255,0
+ex-256,courant,2024-05-14,,-101.69,EUR,-101.69,1,depense,courses,Supermarché,,,,,exemple,256,0
+ex-257,courant,2024-05-23,,-128.71,EUR,-128.71,1,depense,courses,Supermarché,,,,,exemple,257,0
+ex-258,courant,2024-05-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,258,0
+ex-259,courant,2024-05-12,,-99.07,EUR,-99.07,1,depense,restaurants,Restaurant,,,,,exemple,259,0
+ex-260,courant,2024-05-17,,-61.77,EUR,-61.77,1,depense,transport,Transports,,,,,exemple,260,0
+ex-261,courant,2024-05-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,261,0
+ex-262,courant,2024-05-21,,-117.01,EUR,-117.01,1,depense,loisirs,Sortie,,,,,exemple,262,0
+ex-263,courant,2024-05-24,,-74.04,EUR,-74.04,1,depense,sante,Pharmacie,,,,,exemple,263,0
+ex-264,courant,2024-05-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,264,0
+ex-265,courant,2024-05-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g264,,exemple,265,0
+ex-266,livret,2024-05-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g264,,exemple,266,0
+ex-267,courant,2024-05-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g266,,exemple,267,0
+ex-268,pea,2024-05-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g266,,exemple,268,0
+ex-269,pea,2024-05-07,,-267.22,EUR,-267.22,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,269,0
+ex-270,pee,2024-05-20,,900.00,EUR,900.00,1,interessement,,Intéressement,,,,,exemple,270,0
+ex-271,pee,2024-05-20,,-900.00,EUR,-900.00,1,achat_titres,,Souscription FCPE Actions Monde (fictif),,,,FCPE-EXEMPLE,exemple,271,0
+ex-272,courant,2024-06-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,272,0
+ex-273,courant,2024-06-06,,-89.78,EUR,-89.78,1,depense,courses,Supermarché,,,,,exemple,273,0
+ex-274,courant,2024-06-14,,-83.38,EUR,-83.38,1,depense,courses,Supermarché,,,,,exemple,274,0
+ex-275,courant,2024-06-23,,-118.69,EUR,-118.69,1,depense,courses,Supermarché,,,,,exemple,275,0
+ex-276,courant,2024-06-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,276,0
+ex-277,courant,2024-06-12,,-108.79,EUR,-108.79,1,depense,restaurants,Restaurant,,,,,exemple,277,0
+ex-278,courant,2024-06-17,,-71.16,EUR,-71.16,1,depense,transport,Transports,,,,,exemple,278,0
+ex-279,courant,2024-06-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,279,0
+ex-280,courant,2024-06-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,280,0
+ex-281,courant,2024-06-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g280,,exemple,281,0
+ex-282,livret,2024-06-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g280,,exemple,282,0
+ex-283,courant,2024-06-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g282,,exemple,283,0
+ex-284,pea,2024-06-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g282,,exemple,284,0
+ex-285,pea,2024-06-07,,-269.00,EUR,-269.00,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,285,0
+ex-286,courant,2024-07-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,286,0
+ex-287,courant,2024-07-06,,-101.06,EUR,-101.06,1,depense,courses,Supermarché,,,,,exemple,287,0
+ex-288,courant,2024-07-14,,-91.33,EUR,-91.33,1,depense,courses,Supermarché,,,,,exemple,288,0
+ex-289,courant,2024-07-23,,-71.74,EUR,-71.74,1,depense,courses,Supermarché,,,,,exemple,289,0
+ex-290,courant,2024-07-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,290,0
+ex-291,courant,2024-07-12,,-32.23,EUR,-32.23,1,depense,restaurants,Restaurant,,,,,exemple,291,0
+ex-292,courant,2024-07-17,,-36.77,EUR,-36.77,1,depense,transport,Transports,,,,,exemple,292,0
+ex-293,courant,2024-07-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,293,0
+ex-294,courant,2024-07-21,,-185.43,EUR,-185.43,1,depense,loisirs,Sortie,,,,,exemple,294,0
+ex-295,courant,2024-07-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,295,0
+ex-296,courant,2024-07-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g295,,exemple,296,0
+ex-297,livret,2024-07-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g295,,exemple,297,0
+ex-298,courant,2024-07-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g297,,exemple,298,0
+ex-299,pea,2024-07-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g297,,exemple,299,0
+ex-300,pea,2024-07-07,,-253.20,EUR,-253.20,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,300,0
+ex-301,pee,2024-07-16,,300.00,EUR,300.00,1,versement_epargne,,Versement volontaire (salaire),,,,,exemple,301,0
+ex-302,pee,2024-07-16,,300.00,EUR,300.00,1,abondement,,Abondement de l'employeur,,,,,exemple,302,0
+ex-303,pee,2024-07-16,,-600.00,EUR,-600.00,1,achat_titres,,Souscription FCPE Actions Monde (fictif),,,,FCPE-EXEMPLE,exemple,303,0
+ex-304,courant,2024-08-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,304,0
+ex-305,courant,2024-08-06,,-129.28,EUR,-129.28,1,depense,courses,Supermarché,,,,,exemple,305,0
+ex-306,courant,2024-08-14,,-127.30,EUR,-127.30,1,depense,courses,Supermarché,,,,,exemple,306,0
+ex-307,courant,2024-08-23,,-91.88,EUR,-91.88,1,depense,courses,Supermarché,,,,,exemple,307,0
+ex-308,courant,2024-08-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,308,0
+ex-309,courant,2024-08-12,,-47.64,EUR,-47.64,1,depense,restaurants,Restaurant,,,,,exemple,309,0
+ex-310,courant,2024-08-17,,-33.61,EUR,-33.61,1,depense,transport,Transports,,,,,exemple,310,0
+ex-311,courant,2024-08-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,311,0
+ex-312,courant,2024-08-21,,-82.92,EUR,-82.92,1,depense,loisirs,Sortie,,,,,exemple,312,0
+ex-313,courant,2024-08-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,313,0
+ex-314,courant,2024-08-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g313,,exemple,314,0
+ex-315,livret,2024-08-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g313,,exemple,315,0
+ex-316,courant,2024-08-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g315,,exemple,316,0
+ex-317,pea,2024-08-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g315,,exemple,317,0
+ex-318,pea,2024-08-07,,-267.02,EUR,-267.02,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,318,0
+ex-319,courant,2024-09-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,319,0
+ex-320,courant,2024-09-06,,-98.77,EUR,-98.77,1,depense,courses,Supermarché,,,,,exemple,320,0
+ex-321,courant,2024-09-14,,-109.18,EUR,-109.18,1,depense,courses,Supermarché,,,,,exemple,321,0
+ex-322,courant,2024-09-23,,-117.98,EUR,-117.98,1,depense,courses,Supermarché,,,,,exemple,322,0
+ex-323,courant,2024-09-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,323,0
+ex-324,courant,2024-09-12,,-36.78,EUR,-36.78,1,depense,restaurants,Restaurant,,,,,exemple,324,0
+ex-325,courant,2024-09-17,,-59.64,EUR,-59.64,1,depense,transport,Transports,,,,,exemple,325,0
+ex-326,courant,2024-09-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,326,0
+ex-327,courant,2024-09-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,327,0
+ex-328,courant,2024-09-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g327,,exemple,328,0
+ex-329,livret,2024-09-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g327,,exemple,329,0
+ex-330,courant,2024-09-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g329,,exemple,330,0
+ex-331,pea,2024-09-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g329,,exemple,331,0
+ex-332,pea,2024-09-07,,-269.17,EUR,-269.17,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,332,0
+ex-333,courant,2024-10-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,333,0
+ex-334,courant,2024-10-06,,-80.71,EUR,-80.71,1,depense,courses,Supermarché,,,,,exemple,334,0
+ex-335,courant,2024-10-14,,-117.35,EUR,-117.35,1,depense,courses,Supermarché,,,,,exemple,335,0
+ex-336,courant,2024-10-23,,-89.95,EUR,-89.95,1,depense,courses,Supermarché,,,,,exemple,336,0
+ex-337,courant,2024-10-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,337,0
+ex-338,courant,2024-10-12,,-94.07,EUR,-94.07,1,depense,restaurants,Restaurant,,,,,exemple,338,0
+ex-339,courant,2024-10-17,,-78.30,EUR,-78.30,1,depense,transport,Transports,,,,,exemple,339,0
+ex-340,courant,2024-10-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,340,0
+ex-341,courant,2024-10-21,,-124.29,EUR,-124.29,1,depense,loisirs,Sortie,,,,,exemple,341,0
+ex-342,courant,2024-10-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,342,0
+ex-343,courant,2024-10-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g342,,exemple,343,0
+ex-344,livret,2024-10-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g342,,exemple,344,0
+ex-345,courant,2024-10-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g344,,exemple,345,0
+ex-346,pea,2024-10-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g344,,exemple,346,0
+ex-347,pea,2024-10-07,,-270.54,EUR,-270.54,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,347,0
+ex-348,pee,2024-10-16,,300.00,EUR,300.00,1,versement_epargne,,Versement volontaire (salaire),,,,,exemple,348,0
+ex-349,pee,2024-10-16,,300.00,EUR,300.00,1,abondement,,Abondement de l'employeur,,,,,exemple,349,0
+ex-350,pee,2024-10-16,,-600.00,EUR,-600.00,1,achat_titres,,Souscription FCPE Actions Monde (fictif),,,,FCPE-EXEMPLE,exemple,350,0
+ex-351,courant,2024-11-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,351,0
+ex-352,courant,2024-11-06,,-77.62,EUR,-77.62,1,depense,courses,Supermarché,,,,,exemple,352,0
+ex-353,courant,2024-11-14,,-79.07,EUR,-79.07,1,depense,courses,Supermarché,,,,,exemple,353,0
+ex-354,courant,2024-11-23,,-124.29,EUR,-124.29,1,depense,courses,Supermarché,,,,,exemple,354,0
+ex-355,courant,2024-11-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,355,0
+ex-356,courant,2024-11-12,,-94.52,EUR,-94.52,1,depense,restaurants,Restaurant,,,,,exemple,356,0
+ex-357,courant,2024-11-17,,-28.77,EUR,-28.77,1,depense,transport,Transports,,,,,exemple,357,0
+ex-358,courant,2024-11-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,358,0
+ex-359,courant,2024-11-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,359,0
+ex-360,courant,2024-11-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g359,,exemple,360,0
+ex-361,livret,2024-11-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g359,,exemple,361,0
+ex-362,courant,2024-11-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g361,,exemple,362,0
+ex-363,pea,2024-11-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g361,,exemple,363,0
+ex-364,pea,2024-11-07,,-268.56,EUR,-268.56,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,364,0
+ex-365,courant,2024-12-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,365,0
+ex-366,courant,2024-12-06,,-102.92,EUR,-102.92,1,depense,courses,Supermarché,,,,,exemple,366,0
+ex-367,courant,2024-12-14,,-77.86,EUR,-77.86,1,depense,courses,Supermarché,,,,,exemple,367,0
+ex-368,courant,2024-12-23,,-70.85,EUR,-70.85,1,depense,courses,Supermarché,,,,,exemple,368,0
+ex-369,courant,2024-12-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,369,0
+ex-370,courant,2024-12-12,,-107.67,EUR,-107.67,1,depense,restaurants,Restaurant,,,,,exemple,370,0
+ex-371,courant,2024-12-17,,-58.98,EUR,-58.98,1,depense,transport,Transports,,,,,exemple,371,0
+ex-372,courant,2024-12-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,372,0
+ex-373,courant,2024-12-28,,2600.00,EUR,2600.00,1,salaire,,Salaire,,,,,exemple,373,0
+ex-374,courant,2024-12-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g373,,exemple,374,0
+ex-375,livret,2024-12-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g373,,exemple,375,0
+ex-376,courant,2024-12-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g375,,exemple,376,0
+ex-377,pea,2024-12-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g375,,exemple,377,0
+ex-378,pea,2024-12-07,,-255.77,EUR,-255.77,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,378,0
+ex-379,livret,2024-12-31,,144.00,EUR,144.00,1,interets,,Intérêts annuels,,,,,exemple,379,0
+ex-380,courant,2025-01-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,380,0
+ex-381,courant,2025-01-06,,-119.57,EUR,-119.57,1,depense,courses,Supermarché,,,,,exemple,381,0
+ex-382,courant,2025-01-14,,-82.66,EUR,-82.66,1,depense,courses,Supermarché,,,,,exemple,382,0
+ex-383,courant,2025-01-23,,-85.11,EUR,-85.11,1,depense,courses,Supermarché,,,,,exemple,383,0
+ex-384,courant,2025-01-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,384,0
+ex-385,courant,2025-01-12,,-53.44,EUR,-53.44,1,depense,restaurants,Restaurant,,,,,exemple,385,0
+ex-386,courant,2025-01-17,,-34.43,EUR,-34.43,1,depense,transport,Transports,,,,,exemple,386,0
+ex-387,courant,2025-01-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,387,0
+ex-388,courant,2025-01-24,,-49.33,EUR,-49.33,1,depense,sante,Pharmacie,,,,,exemple,388,0
+ex-389,courant,2025-01-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,389,0
+ex-390,courant,2025-01-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g389,,exemple,390,0
+ex-391,livret,2025-01-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g389,,exemple,391,0
+ex-392,courant,2025-01-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g391,,exemple,392,0
+ex-393,pea,2025-01-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g391,,exemple,393,0
+ex-394,pea,2025-01-07,,-269.26,EUR,-269.26,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,394,0
+ex-395,pee,2025-01-16,,300.00,EUR,300.00,1,versement_epargne,,Versement volontaire (salaire),,,,,exemple,395,0
+ex-396,pee,2025-01-16,,300.00,EUR,300.00,1,abondement,,Abondement de l'employeur,,,,,exemple,396,0
+ex-397,pee,2025-01-16,,-600.00,EUR,-600.00,1,achat_titres,,Souscription FCPE Actions Monde (fictif),,,,FCPE-EXEMPLE,exemple,397,0
+ex-398,courant,2025-02-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,398,0
+ex-399,courant,2025-02-06,,-91.23,EUR,-91.23,1,depense,courses,Supermarché,,,,,exemple,399,0
+ex-400,courant,2025-02-14,,-97.49,EUR,-97.49,1,depense,courses,Supermarché,,,,,exemple,400,0
+ex-401,courant,2025-02-23,,-105.00,EUR,-105.00,1,depense,courses,Supermarché,,,,,exemple,401,0
+ex-402,courant,2025-02-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,402,0
+ex-403,courant,2025-02-12,,-102.34,EUR,-102.34,1,depense,restaurants,Restaurant,,,,,exemple,403,0
+ex-404,courant,2025-02-17,,-45.24,EUR,-45.24,1,depense,transport,Transports,,,,,exemple,404,0
+ex-405,courant,2025-02-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,405,0
+ex-406,courant,2025-02-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,406,0
+ex-407,courant,2025-02-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g406,,exemple,407,0
+ex-408,livret,2025-02-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g406,,exemple,408,0
+ex-409,courant,2025-02-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g408,,exemple,409,0
+ex-410,pea,2025-02-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g408,,exemple,410,0
+ex-411,pea,2025-02-07,,-261.77,EUR,-261.77,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,411,0
+ex-412,courant,2025-03-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,412,0
+ex-413,courant,2025-03-06,,-71.12,EUR,-71.12,1,depense,courses,Supermarché,,,,,exemple,413,0
+ex-414,courant,2025-03-14,,-96.41,EUR,-96.41,1,depense,courses,Supermarché,,,,,exemple,414,0
+ex-415,courant,2025-03-23,,-80.99,EUR,-80.99,1,depense,courses,Supermarché,,,,,exemple,415,0
+ex-416,courant,2025-03-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,416,0
+ex-417,courant,2025-03-12,,-30.31,EUR,-30.31,1,depense,restaurants,Restaurant,,,,,exemple,417,0
+ex-418,courant,2025-03-17,,-67.95,EUR,-67.95,1,depense,transport,Transports,,,,,exemple,418,0
+ex-419,courant,2025-03-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,419,0
+ex-420,courant,2025-03-21,,-139.43,EUR,-139.43,1,depense,loisirs,Sortie,,,,,exemple,420,0
+ex-421,courant,2025-03-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,421,0
+ex-422,courant,2025-03-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g421,,exemple,422,0
+ex-423,livret,2025-03-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g421,,exemple,423,0
+ex-424,courant,2025-03-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g423,,exemple,424,0
+ex-425,pea,2025-03-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g423,,exemple,425,0
+ex-426,pea,2025-03-07,,-257.33,EUR,-257.33,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,426,0
+ex-427,courant,2025-04-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,427,0
+ex-428,courant,2025-04-06,,-101.10,EUR,-101.10,1,depense,courses,Supermarché,,,,,exemple,428,0
+ex-429,courant,2025-04-14,,-103.33,EUR,-103.33,1,depense,courses,Supermarché,,,,,exemple,429,0
+ex-430,courant,2025-04-23,,-117.06,EUR,-117.06,1,depense,courses,Supermarché,,,,,exemple,430,0
+ex-431,courant,2025-04-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,431,0
+ex-432,courant,2025-04-12,,-38.49,EUR,-38.49,1,depense,restaurants,Restaurant,,,,,exemple,432,0
+ex-433,courant,2025-04-17,,-53.62,EUR,-53.62,1,depense,transport,Transports,,,,,exemple,433,0
+ex-434,courant,2025-04-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,434,0
+ex-435,courant,2025-04-21,,-98.15,EUR,-98.15,1,depense,loisirs,Sortie,,,,,exemple,435,0
+ex-436,courant,2025-04-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,436,0
+ex-437,courant,2025-04-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g436,,exemple,437,0
+ex-438,livret,2025-04-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g436,,exemple,438,0
+ex-439,courant,2025-04-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g438,,exemple,439,0
+ex-440,pea,2025-04-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g438,,exemple,440,0
+ex-441,pea,2025-04-07,,-249.48,EUR,-249.48,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,441,0
+ex-442,pee,2025-04-16,,300.00,EUR,300.00,1,versement_epargne,,Versement volontaire (salaire),,,,,exemple,442,0
+ex-443,pee,2025-04-16,,300.00,EUR,300.00,1,abondement,,Abondement de l'employeur,,,,,exemple,443,0
+ex-444,pee,2025-04-16,,-600.00,EUR,-600.00,1,achat_titres,,Souscription FCPE Actions Monde (fictif),,,,FCPE-EXEMPLE,exemple,444,0
+ex-445,courant,2025-05-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,445,0
+ex-446,courant,2025-05-06,,-115.60,EUR,-115.60,1,depense,courses,Supermarché,,,,,exemple,446,0
+ex-447,courant,2025-05-14,,-124.75,EUR,-124.75,1,depense,courses,Supermarché,,,,,exemple,447,0
+ex-448,courant,2025-05-23,,-96.59,EUR,-96.59,1,depense,courses,Supermarché,,,,,exemple,448,0
+ex-449,courant,2025-05-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,449,0
+ex-450,courant,2025-05-12,,-79.00,EUR,-79.00,1,depense,restaurants,Restaurant,,,,,exemple,450,0
+ex-451,courant,2025-05-17,,-50.33,EUR,-50.33,1,depense,transport,Transports,,,,,exemple,451,0
+ex-452,courant,2025-05-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,452,0
+ex-453,courant,2025-05-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,453,0
+ex-454,courant,2025-05-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g453,,exemple,454,0
+ex-455,livret,2025-05-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g453,,exemple,455,0
+ex-456,courant,2025-05-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g455,,exemple,456,0
+ex-457,pea,2025-05-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g455,,exemple,457,0
+ex-458,pea,2025-05-07,,-242.65,EUR,-242.65,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,458,0
+ex-459,pee,2025-05-20,,900.00,EUR,900.00,1,interessement,,Intéressement,,,,,exemple,459,0
+ex-460,pee,2025-05-20,,-900.00,EUR,-900.00,1,achat_titres,,Souscription FCPE Actions Monde (fictif),,,,FCPE-EXEMPLE,exemple,460,0
+ex-461,courant,2025-06-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,461,0
+ex-462,courant,2025-06-06,,-98.68,EUR,-98.68,1,depense,courses,Supermarché,,,,,exemple,462,0
+ex-463,courant,2025-06-14,,-126.49,EUR,-126.49,1,depense,courses,Supermarché,,,,,exemple,463,0
+ex-464,courant,2025-06-23,,-111.95,EUR,-111.95,1,depense,courses,Supermarché,,,,,exemple,464,0
+ex-465,courant,2025-06-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,465,0
+ex-466,courant,2025-06-12,,-100.12,EUR,-100.12,1,depense,restaurants,Restaurant,,,,,exemple,466,0
+ex-467,courant,2025-06-17,,-76.53,EUR,-76.53,1,depense,transport,Transports,,,,,exemple,467,0
+ex-468,courant,2025-06-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,468,0
+ex-469,courant,2025-06-21,,-157.50,EUR,-157.50,1,depense,loisirs,Sortie,,,,,exemple,469,0
+ex-470,courant,2025-06-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,470,0
+ex-471,courant,2025-06-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g470,,exemple,471,0
+ex-472,livret,2025-06-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g470,,exemple,472,0
+ex-473,courant,2025-06-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g472,,exemple,473,0
+ex-474,pea,2025-06-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g472,,exemple,474,0
+ex-475,pea,2025-06-07,,-246.71,EUR,-246.71,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,475,0
+ex-476,courant,2025-07-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,476,0
+ex-477,courant,2025-07-06,,-77.30,EUR,-77.30,1,depense,courses,Supermarché,,,,,exemple,477,0
+ex-478,courant,2025-07-14,,-96.53,EUR,-96.53,1,depense,courses,Supermarché,,,,,exemple,478,0
+ex-479,courant,2025-07-23,,-74.35,EUR,-74.35,1,depense,courses,Supermarché,,,,,exemple,479,0
+ex-480,courant,2025-07-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,480,0
+ex-481,courant,2025-07-12,,-49.25,EUR,-49.25,1,depense,restaurants,Restaurant,,,,,exemple,481,0
+ex-482,courant,2025-07-17,,-24.39,EUR,-24.39,1,depense,transport,Transports,,,,,exemple,482,0
+ex-483,courant,2025-07-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,483,0
+ex-484,courant,2025-07-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,484,0
+ex-485,courant,2025-07-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g484,,exemple,485,0
+ex-486,livret,2025-07-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g484,,exemple,486,0
+ex-487,courant,2025-07-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g486,,exemple,487,0
+ex-488,pea,2025-07-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g486,,exemple,488,0
+ex-489,pea,2025-07-07,,-252.10,EUR,-252.10,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,489,0
+ex-490,pee,2025-07-16,,300.00,EUR,300.00,1,versement_epargne,,Versement volontaire (salaire),,,,,exemple,490,0
+ex-491,pee,2025-07-16,,300.00,EUR,300.00,1,abondement,,Abondement de l'employeur,,,,,exemple,491,0
+ex-492,pee,2025-07-16,,-600.00,EUR,-600.00,1,achat_titres,,Souscription FCPE Actions Monde (fictif),,,,FCPE-EXEMPLE,exemple,492,0
+ex-493,courant,2025-08-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,493,0
+ex-494,courant,2025-08-06,,-112.97,EUR,-112.97,1,depense,courses,Supermarché,,,,,exemple,494,0
+ex-495,courant,2025-08-14,,-109.62,EUR,-109.62,1,depense,courses,Supermarché,,,,,exemple,495,0
+ex-496,courant,2025-08-23,,-78.58,EUR,-78.58,1,depense,courses,Supermarché,,,,,exemple,496,0
+ex-497,courant,2025-08-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,497,0
+ex-498,courant,2025-08-12,,-100.63,EUR,-100.63,1,depense,restaurants,Restaurant,,,,,exemple,498,0
+ex-499,courant,2025-08-17,,-78.05,EUR,-78.05,1,depense,transport,Transports,,,,,exemple,499,0
+ex-500,courant,2025-08-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,500,0
+ex-501,courant,2025-08-21,,-240.03,EUR,-240.03,1,depense,loisirs,Sortie,,,,,exemple,501,0
+ex-502,courant,2025-08-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,502,0
+ex-503,courant,2025-08-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g502,,exemple,503,0
+ex-504,livret,2025-08-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g502,,exemple,504,0
+ex-505,courant,2025-08-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g504,,exemple,505,0
+ex-506,pea,2025-08-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g504,,exemple,506,0
+ex-507,pea,2025-08-07,,-231.27,EUR,-231.27,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,507,0
+ex-508,courant,2025-09-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,508,0
+ex-509,courant,2025-09-06,,-119.95,EUR,-119.95,1,depense,courses,Supermarché,,,,,exemple,509,0
+ex-510,courant,2025-09-14,,-79.69,EUR,-79.69,1,depense,courses,Supermarché,,,,,exemple,510,0
+ex-511,courant,2025-09-23,,-95.89,EUR,-95.89,1,depense,courses,Supermarché,,,,,exemple,511,0
+ex-512,courant,2025-09-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,512,0
+ex-513,courant,2025-09-12,,-71.25,EUR,-71.25,1,depense,restaurants,Restaurant,,,,,exemple,513,0
+ex-514,courant,2025-09-17,,-40.35,EUR,-40.35,1,depense,transport,Transports,,,,,exemple,514,0
+ex-515,courant,2025-09-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,515,0
+ex-516,courant,2025-09-21,,-106.89,EUR,-106.89,1,depense,loisirs,Sortie,,,,,exemple,516,0
+ex-517,courant,2025-09-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,517,0
+ex-518,courant,2025-09-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g517,,exemple,518,0
+ex-519,livret,2025-09-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g517,,exemple,519,0
+ex-520,courant,2025-09-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g519,,exemple,520,0
+ex-521,pea,2025-09-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g519,,exemple,521,0
+ex-522,pea,2025-09-07,,-241.87,EUR,-241.87,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,522,0
+ex-523,courant,2025-10-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,523,0
+ex-524,courant,2025-10-06,,-96.43,EUR,-96.43,1,depense,courses,Supermarché,,,,,exemple,524,0
+ex-525,courant,2025-10-14,,-71.08,EUR,-71.08,1,depense,courses,Supermarché,,,,,exemple,525,0
+ex-526,courant,2025-10-23,,-89.89,EUR,-89.89,1,depense,courses,Supermarché,,,,,exemple,526,0
+ex-527,courant,2025-10-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,527,0
+ex-528,courant,2025-10-12,,-79.91,EUR,-79.91,1,depense,restaurants,Restaurant,,,,,exemple,528,0
+ex-529,courant,2025-10-17,,-50.74,EUR,-50.74,1,depense,transport,Transports,,,,,exemple,529,0
+ex-530,courant,2025-10-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,530,0
+ex-531,courant,2025-10-21,,-246.87,EUR,-246.87,1,depense,loisirs,Sortie,,,,,exemple,531,0
+ex-532,courant,2025-10-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,532,0
+ex-533,courant,2025-10-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g532,,exemple,533,0
+ex-534,livret,2025-10-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g532,,exemple,534,0
+ex-535,courant,2025-10-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g534,,exemple,535,0
+ex-536,pea,2025-10-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g534,,exemple,536,0
+ex-537,pea,2025-10-07,,-247.17,EUR,-247.17,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,537,0
+ex-538,pee,2025-10-16,,300.00,EUR,300.00,1,versement_epargne,,Versement volontaire (salaire),,,,,exemple,538,0
+ex-539,pee,2025-10-16,,300.00,EUR,300.00,1,abondement,,Abondement de l'employeur,,,,,exemple,539,0
+ex-540,pee,2025-10-16,,-600.00,EUR,-600.00,1,achat_titres,,Souscription FCPE Actions Monde (fictif),,,,FCPE-EXEMPLE,exemple,540,0
+ex-541,courant,2025-11-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,541,0
+ex-542,courant,2025-11-06,,-85.93,EUR,-85.93,1,depense,courses,Supermarché,,,,,exemple,542,0
+ex-543,courant,2025-11-14,,-72.38,EUR,-72.38,1,depense,courses,Supermarché,,,,,exemple,543,0
+ex-544,courant,2025-11-23,,-116.74,EUR,-116.74,1,depense,courses,Supermarché,,,,,exemple,544,0
+ex-545,courant,2025-11-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,545,0
+ex-546,courant,2025-11-12,,-51.64,EUR,-51.64,1,depense,restaurants,Restaurant,,,,,exemple,546,0
+ex-547,courant,2025-11-17,,-27.77,EUR,-27.77,1,depense,transport,Transports,,,,,exemple,547,0
+ex-548,courant,2025-11-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,548,0
+ex-549,courant,2025-11-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,549,0
+ex-550,courant,2025-11-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g549,,exemple,550,0
+ex-551,livret,2025-11-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g549,,exemple,551,0
+ex-552,courant,2025-11-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g551,,exemple,552,0
+ex-553,pea,2025-11-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g551,,exemple,553,0
+ex-554,pea,2025-11-07,,-251.55,EUR,-251.55,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,554,0
+ex-555,courant,2025-12-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,555,0
+ex-556,courant,2025-12-06,,-78.96,EUR,-78.96,1,depense,courses,Supermarché,,,,,exemple,556,0
+ex-557,courant,2025-12-14,,-125.15,EUR,-125.15,1,depense,courses,Supermarché,,,,,exemple,557,0
+ex-558,courant,2025-12-23,,-104.24,EUR,-104.24,1,depense,courses,Supermarché,,,,,exemple,558,0
+ex-559,courant,2025-12-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,559,0
+ex-560,courant,2025-12-12,,-86.03,EUR,-86.03,1,depense,restaurants,Restaurant,,,,,exemple,560,0
+ex-561,courant,2025-12-17,,-25.37,EUR,-25.37,1,depense,transport,Transports,,,,,exemple,561,0
+ex-562,courant,2025-12-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,562,0
+ex-563,courant,2025-12-21,,-184.52,EUR,-184.52,1,depense,loisirs,Sortie,,,,,exemple,563,0
+ex-564,courant,2025-12-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,564,0
+ex-565,courant,2025-12-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g564,,exemple,565,0
+ex-566,livret,2025-12-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g564,,exemple,566,0
+ex-567,courant,2025-12-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g566,,exemple,567,0
+ex-568,pea,2025-12-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g566,,exemple,568,0
+ex-569,pea,2025-12-07,,-269.57,EUR,-269.57,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,569,0
+ex-570,livret,2025-12-31,,216.00,EUR,216.00,1,interets,,Intérêts annuels,,,,,exemple,570,0
+ex-571,courant,2026-01-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,571,0
+ex-572,courant,2026-01-06,,-108.07,EUR,-108.07,1,depense,courses,Supermarché,,,,,exemple,572,0
+ex-573,courant,2026-01-14,,-118.10,EUR,-118.10,1,depense,courses,Supermarché,,,,,exemple,573,0
+ex-574,courant,2026-01-23,,-75.02,EUR,-75.02,1,depense,courses,Supermarché,,,,,exemple,574,0
+ex-575,courant,2026-01-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,575,0
+ex-576,courant,2026-01-12,,-98.50,EUR,-98.50,1,depense,restaurants,Restaurant,,,,,exemple,576,0
+ex-577,courant,2026-01-17,,-24.00,EUR,-24.00,1,depense,transport,Transports,,,,,exemple,577,0
+ex-578,courant,2026-01-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,578,0
+ex-579,courant,2026-01-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,579,0
+ex-580,courant,2026-01-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g579,,exemple,580,0
+ex-581,livret,2026-01-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g579,,exemple,581,0
+ex-582,courant,2026-01-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g581,,exemple,582,0
+ex-583,pea,2026-01-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g581,,exemple,583,0
+ex-584,pea,2026-01-07,,-266.27,EUR,-266.27,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,584,0
+ex-585,pee,2026-01-16,,300.00,EUR,300.00,1,versement_epargne,,Versement volontaire (salaire),,,,,exemple,585,0
+ex-586,pee,2026-01-16,,300.00,EUR,300.00,1,abondement,,Abondement de l'employeur,,,,,exemple,586,0
+ex-587,pee,2026-01-16,,-600.00,EUR,-600.00,1,achat_titres,,Souscription FCPE Actions Monde (fictif),,,,FCPE-EXEMPLE,exemple,587,0
+ex-588,courant,2026-02-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,588,0
+ex-589,courant,2026-02-06,,-125.60,EUR,-125.60,1,depense,courses,Supermarché,,,,,exemple,589,0
+ex-590,courant,2026-02-14,,-86.07,EUR,-86.07,1,depense,courses,Supermarché,,,,,exemple,590,0
+ex-591,courant,2026-02-23,,-77.75,EUR,-77.75,1,depense,courses,Supermarché,,,,,exemple,591,0
+ex-592,courant,2026-02-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,592,0
+ex-593,courant,2026-02-12,,-72.15,EUR,-72.15,1,depense,restaurants,Restaurant,,,,,exemple,593,0
+ex-594,courant,2026-02-17,,-34.31,EUR,-34.31,1,depense,transport,Transports,,,,,exemple,594,0
+ex-595,courant,2026-02-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,595,0
+ex-596,courant,2026-02-21,,-73.90,EUR,-73.90,1,depense,loisirs,Sortie,,,,,exemple,596,0
+ex-597,courant,2026-02-24,,-34.12,EUR,-34.12,1,depense,sante,Pharmacie,,,,,exemple,597,0
+ex-598,courant,2026-02-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,598,0
+ex-599,courant,2026-02-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g598,,exemple,599,0
+ex-600,livret,2026-02-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g598,,exemple,600,0
+ex-601,courant,2026-02-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g600,,exemple,601,0
+ex-602,pea,2026-02-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g600,,exemple,602,0
+ex-603,pea,2026-02-07,,-265.81,EUR,-265.81,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,603,0
+ex-604,courant,2026-03-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,604,0
+ex-605,courant,2026-03-06,,-115.57,EUR,-115.57,1,depense,courses,Supermarché,,,,,exemple,605,0
+ex-606,courant,2026-03-14,,-87.40,EUR,-87.40,1,depense,courses,Supermarché,,,,,exemple,606,0
+ex-607,courant,2026-03-23,,-100.01,EUR,-100.01,1,depense,courses,Supermarché,,,,,exemple,607,0
+ex-608,courant,2026-03-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,608,0
+ex-609,courant,2026-03-12,,-44.23,EUR,-44.23,1,depense,restaurants,Restaurant,,,,,exemple,609,0
+ex-610,courant,2026-03-17,,-40.82,EUR,-40.82,1,depense,transport,Transports,,,,,exemple,610,0
+ex-611,courant,2026-03-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,611,0
+ex-612,courant,2026-03-21,,-92.59,EUR,-92.59,1,depense,loisirs,Sortie,,,,,exemple,612,0
+ex-613,courant,2026-03-24,,-71.32,EUR,-71.32,1,depense,sante,Pharmacie,,,,,exemple,613,0
+ex-614,courant,2026-03-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,614,0
+ex-615,courant,2026-03-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g614,,exemple,615,0
+ex-616,livret,2026-03-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g614,,exemple,616,0
+ex-617,courant,2026-03-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g616,,exemple,617,0
+ex-618,pea,2026-03-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g616,,exemple,618,0
+ex-619,pea,2026-03-07,,-263.04,EUR,-263.04,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,619,0
+ex-620,courant,2026-04-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,620,0
+ex-621,courant,2026-04-06,,-98.49,EUR,-98.49,1,depense,courses,Supermarché,,,,,exemple,621,0
+ex-622,courant,2026-04-14,,-126.08,EUR,-126.08,1,depense,courses,Supermarché,,,,,exemple,622,0
+ex-623,courant,2026-04-23,,-76.38,EUR,-76.38,1,depense,courses,Supermarché,,,,,exemple,623,0
+ex-624,courant,2026-04-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,624,0
+ex-625,courant,2026-04-12,,-95.51,EUR,-95.51,1,depense,restaurants,Restaurant,,,,,exemple,625,0
+ex-626,courant,2026-04-17,,-45.93,EUR,-45.93,1,depense,transport,Transports,,,,,exemple,626,0
+ex-627,courant,2026-04-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,627,0
+ex-628,courant,2026-04-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,628,0
+ex-629,courant,2026-04-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g628,,exemple,629,0
+ex-630,livret,2026-04-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g628,,exemple,630,0
+ex-631,courant,2026-04-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g630,,exemple,631,0
+ex-632,pea,2026-04-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g630,,exemple,632,0
+ex-633,pea,2026-04-07,,-257.80,EUR,-257.80,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,633,0
+ex-634,pee,2026-04-16,,300.00,EUR,300.00,1,versement_epargne,,Versement volontaire (salaire),,,,,exemple,634,0
+ex-635,pee,2026-04-16,,300.00,EUR,300.00,1,abondement,,Abondement de l'employeur,,,,,exemple,635,0
+ex-636,pee,2026-04-16,,-600.00,EUR,-600.00,1,achat_titres,,Souscription FCPE Actions Monde (fictif),,,,FCPE-EXEMPLE,exemple,636,0
+ex-637,courant,2026-05-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,637,0
+ex-638,courant,2026-05-06,,-111.26,EUR,-111.26,1,depense,courses,Supermarché,,,,,exemple,638,0
+ex-639,courant,2026-05-14,,-128.95,EUR,-128.95,1,depense,courses,Supermarché,,,,,exemple,639,0
+ex-640,courant,2026-05-23,,-90.56,EUR,-90.56,1,depense,courses,Supermarché,,,,,exemple,640,0
+ex-641,courant,2026-05-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,641,0
+ex-642,courant,2026-05-12,,-96.58,EUR,-96.58,1,depense,restaurants,Restaurant,,,,,exemple,642,0
+ex-643,courant,2026-05-17,,-62.40,EUR,-62.40,1,depense,transport,Transports,,,,,exemple,643,0
+ex-644,courant,2026-05-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,644,0
+ex-645,courant,2026-05-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,645,0
+ex-646,courant,2026-05-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g645,,exemple,646,0
+ex-647,livret,2026-05-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g645,,exemple,647,0
+ex-648,courant,2026-05-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g647,,exemple,648,0
+ex-649,pea,2026-05-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g647,,exemple,649,0
+ex-650,pea,2026-05-07,,-258.38,EUR,-258.38,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,650,0
+ex-651,pee,2026-05-20,,900.00,EUR,900.00,1,interessement,,Intéressement,,,,,exemple,651,0
+ex-652,pee,2026-05-20,,-900.00,EUR,-900.00,1,achat_titres,,Souscription FCPE Actions Monde (fictif),,,,FCPE-EXEMPLE,exemple,652,0
+ex-653,courant,2026-06-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,653,0
+ex-654,courant,2026-06-06,,-77.79,EUR,-77.79,1,depense,courses,Supermarché,,,,,exemple,654,0
+ex-655,courant,2026-06-14,,-74.24,EUR,-74.24,1,depense,courses,Supermarché,,,,,exemple,655,0
+ex-656,courant,2026-06-23,,-114.45,EUR,-114.45,1,depense,courses,Supermarché,,,,,exemple,656,0
+ex-657,courant,2026-06-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,657,0
+ex-658,courant,2026-06-12,,-50.45,EUR,-50.45,1,depense,restaurants,Restaurant,,,,,exemple,658,0
+ex-659,courant,2026-06-17,,-29.79,EUR,-29.79,1,depense,transport,Transports,,,,,exemple,659,0
+ex-660,courant,2026-06-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,660,0
+ex-661,courant,2026-06-21,,-216.67,EUR,-216.67,1,depense,loisirs,Sortie,,,,,exemple,661,0
+ex-662,courant,2026-06-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,662,0
+ex-663,courant,2026-06-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g662,,exemple,663,0
+ex-664,livret,2026-06-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g662,,exemple,664,0
+ex-665,courant,2026-06-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g664,,exemple,665,0
+ex-666,pea,2026-06-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g664,,exemple,666,0
+ex-667,pea,2026-06-07,,-257.42,EUR,-257.42,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,667,0
+ex-668,courant,2026-07-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,668,0
+ex-669,courant,2026-07-06,,-84.53,EUR,-84.53,1,depense,courses,Supermarché,,,,,exemple,669,0
+ex-670,courant,2026-07-14,,-87.58,EUR,-87.58,1,depense,courses,Supermarché,,,,,exemple,670,0
+ex-671,courant,2026-07-23,,-97.57,EUR,-97.57,1,depense,courses,Supermarché,,,,,exemple,671,0
+ex-672,courant,2026-07-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,672,0
+ex-673,courant,2026-07-12,,-42.60,EUR,-42.60,1,depense,restaurants,Restaurant,,,,,exemple,673,0
+ex-674,courant,2026-07-17,,-46.75,EUR,-46.75,1,depense,transport,Transports,,,,,exemple,674,0
+ex-675,courant,2026-07-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,675,0
+ex-676,courant,2026-07-21,,-241.98,EUR,-241.98,1,depense,loisirs,Sortie,,,,,exemple,676,0
+ex-677,courant,2026-07-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,677,0
+ex-678,courant,2026-07-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g677,,exemple,678,0
+ex-679,livret,2026-07-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g677,,exemple,679,0
+ex-680,courant,2026-07-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g679,,exemple,680,0
+ex-681,pea,2026-07-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g679,,exemple,681,0
+ex-682,pea,2026-07-07,,-253.94,EUR,-253.94,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,682,0
+ex-683,pee,2026-07-16,,300.00,EUR,300.00,1,versement_epargne,,Versement volontaire (salaire),,,,,exemple,683,0
+ex-684,pee,2026-07-16,,300.00,EUR,300.00,1,abondement,,Abondement de l'employeur,,,,,exemple,684,0
+ex-685,pee,2026-07-16,,-600.00,EUR,-600.00,1,achat_titres,,Souscription FCPE Actions Monde (fictif),,,,FCPE-EXEMPLE,exemple,685,0
+ex-686,courant,2026-08-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,686,0
+ex-687,courant,2026-08-06,,-127.94,EUR,-127.94,1,depense,courses,Supermarché,,,,,exemple,687,0
+ex-688,courant,2026-08-14,,-88.57,EUR,-88.57,1,depense,courses,Supermarché,,,,,exemple,688,0
+ex-689,courant,2026-08-23,,-91.40,EUR,-91.40,1,depense,courses,Supermarché,,,,,exemple,689,0
+ex-690,courant,2026-08-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,690,0
+ex-691,courant,2026-08-12,,-30.09,EUR,-30.09,1,depense,restaurants,Restaurant,,,,,exemple,691,0
+ex-692,courant,2026-08-17,,-42.90,EUR,-42.90,1,depense,transport,Transports,,,,,exemple,692,0
+ex-693,courant,2026-08-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,693,0
+ex-694,courant,2026-08-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,694,0
+ex-695,courant,2026-08-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g694,,exemple,695,0
+ex-696,livret,2026-08-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g694,,exemple,696,0
+ex-697,courant,2026-08-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g696,,exemple,697,0
+ex-698,pea,2026-08-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g696,,exemple,698,0
+ex-699,pea,2026-08-07,,-258.72,EUR,-258.72,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,699,0
+ex-700,courant,2026-09-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,700,0
+ex-701,courant,2026-09-06,,-70.30,EUR,-70.30,1,depense,courses,Supermarché,,,,,exemple,701,0
+ex-702,courant,2026-09-14,,-85.85,EUR,-85.85,1,depense,courses,Supermarché,,,,,exemple,702,0
+ex-703,courant,2026-09-23,,-75.39,EUR,-75.39,1,depense,courses,Supermarché,,,,,exemple,703,0
+ex-704,courant,2026-09-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,704,0
+ex-705,courant,2026-09-12,,-61.96,EUR,-61.96,1,depense,restaurants,Restaurant,,,,,exemple,705,0
+ex-706,courant,2026-09-17,,-22.50,EUR,-22.50,1,depense,transport,Transports,,,,,exemple,706,0
+ex-707,courant,2026-09-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,707,0
+ex-708,courant,2026-09-21,,-103.89,EUR,-103.89,1,depense,loisirs,Sortie,,,,,exemple,708,0
+ex-709,courant,2026-09-24,,-60.99,EUR,-60.99,1,depense,sante,Pharmacie,,,,,exemple,709,0
+ex-710,courant,2026-09-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,710,0
+ex-711,courant,2026-09-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g710,,exemple,711,0
+ex-712,livret,2026-09-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g710,,exemple,712,0
+ex-713,courant,2026-09-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g712,,exemple,713,0
+ex-714,pea,2026-09-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g712,,exemple,714,0
+ex-715,pea,2026-09-07,,-248.07,EUR,-248.07,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,715,0
+ex-716,courant,2026-10-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,716,0
+ex-717,courant,2026-10-06,,-109.45,EUR,-109.45,1,depense,courses,Supermarché,,,,,exemple,717,0
+ex-718,courant,2026-10-14,,-112.96,EUR,-112.96,1,depense,courses,Supermarché,,,,,exemple,718,0
+ex-719,courant,2026-10-23,,-122.75,EUR,-122.75,1,depense,courses,Supermarché,,,,,exemple,719,0
+ex-720,courant,2026-10-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,720,0
+ex-721,courant,2026-10-12,,-61.16,EUR,-61.16,1,depense,restaurants,Restaurant,,,,,exemple,721,0
+ex-722,courant,2026-10-17,,-39.57,EUR,-39.57,1,depense,transport,Transports,,,,,exemple,722,0
+ex-723,courant,2026-10-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,723,0
+ex-724,courant,2026-10-24,,-70.69,EUR,-70.69,1,depense,sante,Pharmacie,,,,,exemple,724,0
+ex-725,courant,2026-10-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,725,0
+ex-726,courant,2026-10-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g725,,exemple,726,0
+ex-727,livret,2026-10-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g725,,exemple,727,0
+ex-728,courant,2026-10-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g727,,exemple,728,0
+ex-729,pea,2026-10-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g727,,exemple,729,0
+ex-730,pea,2026-10-07,,-248.67,EUR,-248.67,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,730,0
+ex-731,pee,2026-10-16,,300.00,EUR,300.00,1,versement_epargne,,Versement volontaire (salaire),,,,,exemple,731,0
+ex-732,pee,2026-10-16,,300.00,EUR,300.00,1,abondement,,Abondement de l'employeur,,,,,exemple,732,0
+ex-733,pee,2026-10-16,,-600.00,EUR,-600.00,1,achat_titres,,Souscription FCPE Actions Monde (fictif),,,,FCPE-EXEMPLE,exemple,733,0
+ex-734,courant,2026-11-03,,-900.00,EUR,-900.00,1,depense,logement,Loyer,,,,,exemple,734,0
+ex-735,courant,2026-11-06,,-120.12,EUR,-120.12,1,depense,courses,Supermarché,,,,,exemple,735,0
+ex-736,courant,2026-11-14,,-123.52,EUR,-123.52,1,depense,courses,Supermarché,,,,,exemple,736,0
+ex-737,courant,2026-11-23,,-107.64,EUR,-107.64,1,depense,courses,Supermarché,,,,,exemple,737,0
+ex-738,courant,2026-11-10,,-24.99,EUR,-24.99,1,depense,telephone_internet,Forfait mobile et internet,,,,,exemple,738,0
+ex-739,courant,2026-11-12,,-88.71,EUR,-88.71,1,depense,restaurants,Restaurant,,,,,exemple,739,0
+ex-740,courant,2026-11-17,,-68.73,EUR,-68.73,1,depense,transport,Transports,,,,,exemple,740,0
+ex-741,courant,2026-11-20,,-12.99,EUR,-12.99,1,depense,abonnements,Abonnement musique,,,,,exemple,741,0
+ex-742,courant,2026-11-21,,-149.99,EUR,-149.99,1,depense,loisirs,Sortie,,,,,exemple,742,0
+ex-743,courant,2026-11-28,,2750.00,EUR,2750.00,1,salaire,,Salaire,,,,,exemple,743,0
+ex-744,courant,2026-11-04,,-200.00,EUR,-200.00,1,virement_interne,,Vers le livret A,,livret,g743,,exemple,744,0
+ex-745,livret,2026-11-04,,200.00,EUR,200.00,1,virement_interne,,Virement reçu,,courant,g743,,exemple,745,0
+ex-746,courant,2026-11-05,,-300.00,EUR,-300.00,1,virement_interne,,Vers le PEA,,pea,g745,,exemple,746,0
+ex-747,pea,2026-11-05,,300.00,EUR,300.00,1,virement_interne,,Virement reçu,,courant,g745,,exemple,747,0
+ex-748,pea,2026-11-07,,-257.52,EUR,-257.52,1,achat_titres,,Achat iShares Core MSCI World UCITS ETF,,,,IE00B4L5Y983,exemple,748,0
