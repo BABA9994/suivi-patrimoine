@@ -38,6 +38,11 @@ services:
     container_name: patrimoine-collecte
     command: ["npx", "tsx", "scripts/collecte.ts"]
     networks: [interne]
+    depends_on:
+      base:
+        condition: service_healthy
+      web:
+        condition: service_healthy   # le site applique les migrations au démarrage
 
   base:
     image: postgres:17-alpine
