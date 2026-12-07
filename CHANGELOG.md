@@ -4,6 +4,10 @@ Toutes les évolutions notables du site sont listées ici, de la plus récente �
 Format : une section par version (`## [x.y.z] — AAAA-MM-JJ`), une ligne par changement.
 Numérotation : x = refonte, y = nouvelle fonction, z = correctif ou ajustement.
 
+## [0.1.2] — 2026-12-07
+
+- Changement du mot de passe (commande serveur `patrimoine-mdp`) : saisie en double, message clair en cas d'erreur, redémarrage forcé et vérification que le site utilise bien le nouveau mot de passe.
+
 ## [0.1.1] — 2026-12-07
 
 - Version affichée en bas de chaque page, avec les 3 derniers changements et un lien vers ce journal.

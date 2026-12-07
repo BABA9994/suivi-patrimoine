@@ -1,11 +1,28 @@
 #!/usr/bin/env bash
-# Change le mot de passe de connexion au site (demandé au clavier, jamais affiché), puis redémarre le site.
+# Change le mot de passe de connexion au site (demandé deux fois au clavier, jamais affiché), puis redémarre le site
+# et vérifie qu'il utilise bien la nouvelle empreinte. À lancer depuis l'ordinateur avec : ssh -t <serveur> patrimoine-mdp
 [ "$(id -u)" -eq 0 ] || exec sudo "$0" "$@"
-set -euo pipefail
-cd /opt/patrimoine
+set -uo pipefail
+cd /opt/patrimoine || exit 1
+erreur() { echo "ÉCHEC : $*" >&2; echo "Mot de passe NON changé (l'ancien reste valable)." >&2; exit 1; }
+
+[ -t 0 ] || erreur "pas de clavier : lancez « ssh -t <serveur> patrimoine-mdp »"
 read -rsp "Nouveau mot de passe (12 caractères minimum) : " mdp; echo
-empreinte="$(printf '%s' "$mdp" | docker compose exec -T collecte npx tsx scripts/mot-de-passe.ts --stdin)"
-unset mdp
+read -rsp "Retapez-le : " mdp2; echo
+[ "$mdp" = "$mdp2" ] || erreur "les deux saisies sont différentes"
+[ "${#mdp}" -ge 12 ] || erreur "trop court (${#mdp} caractères, 12 minimum)"
+
+empreinte="$(printf '%s' "$mdp" | docker compose exec -T collecte npx tsx scripts/mot-de-passe.ts --stdin 2>/dev/null | tail -n 1 | tr -d '\r')"
+unset mdp mdp2
+[[ "$empreinte" =~ ^[A-Za-z0-9+/=]{100,}$ ]] || erreur "empreinte non générée (le conteneur collecte tourne-t-il ? patrimoine-etat)"
+
+cp -p .env .env.precedent
 sed -i "s|^ADMIN_MOT_DE_PASSE_HASH=.*|ADMIN_MOT_DE_PASSE_HASH=${empreinte}|" .env
-docker compose up -d web collecte
-echo "Mot de passe changé ; les sessions ouvertes restent valides jusqu'à leur expiration."
+grep -q "^ADMIN_MOT_DE_PASSE_HASH=${empreinte}$" .env || { mv .env.precedent .env; erreur "écriture du fichier .env impossible"; }
+
+echo "Redémarrage du site…"
+docker compose up -d --force-recreate web collecte >/dev/null 2>&1 || erreur "redémarrage impossible"
+actuelle="$(docker exec patrimoine-web printenv ADMIN_MOT_DE_PASSE_HASH)"
+[ "$actuelle" = "$empreinte" ] || erreur "le site n'a pas pris la nouvelle empreinte"
+rm -f .env.precedent
+echo "Mot de passe changé et actif. Les sessions déjà ouvertes restent valides jusqu'à leur expiration."
