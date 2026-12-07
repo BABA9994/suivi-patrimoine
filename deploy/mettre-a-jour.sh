@@ -8,7 +8,7 @@ DOSSIER="${PATRIMOINE_DOSSIER:-/opt/patrimoine}"
 cd "$DOSSIER"
 journal() { echo "$(date -u +%FT%TZ) $*"; }
 
-git fetch --quiet origin main
+git fetch --quiet --tags origin main
 AVANT="$(git rev-parse HEAD)"
 APRES="$(git rev-parse origin/main)"
 if [ "$AVANT" = "$APRES" ] && [ "${1:-}" != "--forcer" ]; then
